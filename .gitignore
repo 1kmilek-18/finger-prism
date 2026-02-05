@@ -9,3 +9,6 @@ build/
 coverage/
 .turbo/
 .next/
+playwright-report/
+test-results/
+.next/

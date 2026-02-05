@@ -15,6 +15,11 @@
 
 ## 仕様一覧
 
-| ID       | タイトル | ステータス | 実装先 |
-| -------- | -------- | ---------- | ------ |
-| _(まだ仕様はありません。`specs/_template.md` をコピーして最初の仕様を書きましょう)_ |
+| ID       | タイトル                 | ステータス | 実装先                                     |
+| -------- | ------------------------ | ---------- | ------------------------------------------ |
+| SPEC-000 | プロジェクト概要         | `draft`    | -                                          |
+| SPEC-001 | カメラ入力・指先検出     | `draft`    | `src/lib/camera.ts`, `src/lib/hand-detector.ts` |
+| SPEC-002 | プリズム描画エンジン     | `draft`    | `src/lib/prism-geometry.ts`, `src/lib/prism-renderer.ts` |
+| SPEC-003 | ジェスチャー操作マッピング | `draft`  | `src/lib/gesture-engine.ts`                |
+| SPEC-004 | AR 風 UI レイヤー          | `draft`  | `src/components/ARScene.tsx`, `src/components/HUD.tsx` |
+| SPEC-010 | **要求仕様書（統合）**     | `draft`  | -（横断ドキュメント）                      |
